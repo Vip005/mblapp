@@ -75,7 +75,7 @@ export const StoreProvider = ({ children }: { children: ReactNode }) => {
       if (match) {
         await selectStore(match);
       } else {
-        const dummyStore: Store = {
+        const fallbackStore: Store = {
           id: storeId,
           name: `Store #${storeId}`,
           storeCode: `STORE-${storeId}`,
@@ -86,8 +86,8 @@ export const StoreProvider = ({ children }: { children: ReactNode }) => {
           phone: '',
           isActive: true,
         };
-        await storeService.setSelectedStore(dummyStore);
-        setSelectedStore(dummyStore);
+        await storeService.setSelectedStore(fallbackStore);
+        setSelectedStore(fallbackStore);
         setSelectedStoreId(storeId);
       }
     },

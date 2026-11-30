@@ -294,7 +294,7 @@ export const SettingsScreen: React.FC = () => {
               },
             ]}
           >
-            Log Out from FreshMart
+            Log Out
           </Text>
         </TouchableOpacity>
 

@@ -139,7 +139,7 @@ export const LoginScreen: React.FC = () => {
       style={[styles.container, { backgroundColor: theme.colors.background }]}
     >
       {/* Top Bar with optional Back button and Skip / Browse as Guest */}
-      <View style={[styles.topBar, { paddingTop: Math.max(insets.top, 12) }]}>
+      {/* <View style={[styles.topBar, { paddingTop: Math.max(insets.top, 12) }]}>
         {rootNav?.canGoBack() ? (
           <TouchableOpacity
             onPress={() => rootNav.goBack()}
@@ -151,7 +151,6 @@ export const LoginScreen: React.FC = () => {
         ) : (
           <View style={{ width: 40 }} />
         )}
-
         <TouchableOpacity
           onPress={handleBrowseAsGuest}
           hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
@@ -162,7 +161,7 @@ export const LoginScreen: React.FC = () => {
           </Text>
           <Ionicons name="chevron-forward" size={14} color={theme.colors.primary} />
         </TouchableOpacity>
-      </View>
+      </View> */}
 
       <ScrollView
         contentContainerStyle={[
@@ -329,25 +328,6 @@ export const LoginScreen: React.FC = () => {
             </View>
           ) : null}
 
-          {/* Development Demo Quick-Fill */}
-          {__DEV__ && (
-            <TouchableOpacity
-              activeOpacity={0.8}
-              onPress={handleFillDemo}
-              style={[
-                styles.devDemoPill,
-                {
-                  backgroundColor: theme.colors.primaryLight,
-                  borderColor: theme.colors.primary,
-                },
-              ]}
-            >
-              <Ionicons name="flash" size={14} color={theme.colors.primaryDark} />
-              <Text style={[styles.devDemoText, { color: theme.colors.primaryDarker }]}>
-                DEV: Fill Demo (9876543210)
-              </Text>
-            </TouchableOpacity>
-          )}
 
           {/* Primary Action Button */}
           <View style={styles.actionBtnWrap}>
@@ -360,30 +340,7 @@ export const LoginScreen: React.FC = () => {
               rightIcon={<Ionicons name="arrow-forward" size={18} color="#FFFFFF" />}
             />
           </View>
-
-          {/* Guest Exploration Option */}
-          <View style={styles.dividerRow}>
-            <View style={[styles.dividerLine, { backgroundColor: theme.colors.border }]} />
-            <Text style={[styles.dividerText, { color: theme.colors.textMuted }]}>OR</Text>
-            <View style={[styles.dividerLine, { backgroundColor: theme.colors.border }]} />
-          </View>
-
-          <TouchableOpacity
-            activeOpacity={0.8}
-            onPress={handleBrowseAsGuest}
-            style={[
-              styles.guestBtn,
-              {
-                borderColor: theme.colors.border,
-                backgroundColor: theme.colors.surface,
-              },
-            ]}
-          >
-            <Ionicons name="compass-outline" size={18} color={theme.colors.primary} />
-            <Text style={[styles.guestBtnText, { color: theme.colors.textPrimary }]}>
-              Explore Groceries as Guest
-            </Text>
-          </TouchableOpacity>
+          
 
           {/* Trust / Terms Footer */}
           <Text style={[styles.termsText, { color: theme.colors.textMuted }]}>

@@ -115,7 +115,7 @@ export const ProfileScreen: React.FC = () => {
           action: () =>
             Alert.alert(
               'Customer Care Support',
-              'Need assistance with your grocery order? Call our 24/7 toll-free support line at 1800-123-GROCERY or email support@freshmart.demo',
+              'Need assistance with your grocery order? Please contact our Customer Support team for assistance.',
               [{ text: 'Close' }]
             ),
         },
@@ -125,7 +125,7 @@ export const ProfileScreen: React.FC = () => {
           action: () =>
             Alert.alert(
               'Terms & Conditions',
-              'This is a complete frontend demonstration grocery mobile application built with React Native and local dummy datasets.',
+              'Please review these Terms & Conditions before using FreshMart services. By continuing to use the application, you agree to these terms.',
               [{ text: 'OK' }]
             ),
         },

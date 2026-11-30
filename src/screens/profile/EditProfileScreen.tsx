@@ -165,7 +165,7 @@ export const EditProfileScreen: React.FC = () => {
             label="Email Address"
             value={email}
             onChangeText={setEmail}
-            placeholder="your.email@example.com"
+            placeholder="Enter your email address"
             keyboardType="email-address"
             autoCapitalize="none"
             leftIconName="mail-outline"
